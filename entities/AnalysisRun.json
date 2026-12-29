@@ -1,0 +1,16 @@
+{
+  "name": "AnalysisRun",
+  "type": "object",
+  "properties": {
+    "cadence": { "type": "number", "description": "Cadence measured in the analysed window" },
+    "speed": { "type": "number", "description": "Speed in km/h" },
+    "headline": { "type": "string", "description": "Headline of the generated report" }
+  },
+  "required": ["cadence", "speed"],
+  "rls": {
+    "read": { "user_condition": { "role": "admin" } },
+    "create": { "user_condition": { "role": "admin" } },
+    "update": { "user_condition": { "role": "admin" } },
+    "delete": { "user_condition": { "role": "admin" } }
+  }
+}

@@ -12,9 +12,16 @@ Smart Shoe is an interactive digital twin of a sensor-equipped running shoe:
 
 The telemetry on the Monitor page is simulated, not read from a real shoe.
 
-## Source code
+## Source code (partial)
 
-The app is hosted on Base44. This repository currently contains only this README and links to the live demo.
+The app is built on Base44. This repository holds only the files that could be copied from the Base44 editor so far:
+
+- `entities/` — data models: `AnalysisRun`, `User`
+- `config/site.json` — build and serve settings
+- `src/api/base44Client.js` — Base44 client setup
+- `src/components/analysis/` — `AiReport`, `Classifier`, `FeatureTable`, `FindingRow`, `ReportBody`
+
+**Not yet included:** the rest of `src/` (pages, routes, hooks, `lib/` telemetry and server functions, UI components, styles), `package.json`, and the Base44 backend functions (for example `writeGaitReport`). The app will not build from this repo until those are added.
 
 ## License
 
