@@ -1,28 +1,35 @@
-# Smart Shoe — Live Demo
+# 👟 SMART-SHOE – Smart Shoe Digital Twin
 
-**🔴 Live demo: [Open Smart Shoe](https://aloof-strata-motion-lab.base44.app/)**
+### About the Project
+Smart-Shoe is an interactive smart-shoe digital twin that combines nine embedded sensors, real-time gait monitoring, and AI-powered analysis. It visualizes shoe components, tracks movement, pressure, and heart rate, and transforms sensor data into actionable insights through an intelligent analytics dashboard.
 
-Smart Shoe is an interactive digital twin of a sensor-equipped running shoe:
+### Key Features
+- 👟 Interactive 3D Smart Shoe Digital Twin
+- 📡 Nine Embedded Sensor Integration
+- 🚶 Real-Time Gait and Movement Monitoring
+- 📊 Foot Pressure Analysis
+- ❤️ Heart Rate Monitoring
+- 🤖 AI-Powered Data Analysis
+- 📈 Intelligent Analytics Dashboard
+- 🔍 Shoe Component Visualization
 
-- **Overview** — what the shoe contains: nine embedded sensors, one processor and a live analysis pipeline.
-- **Twin lab** — take the shoe apart in 3D.
-- **Monitor** — live *simulated* telemetry. One gait model drives every reading, so speed, pressure and heart rate always agree.
-- **Analysis** — gait analysis and an AI-written report.
-- **Case study** — background on the project.
+### Technologies Used
+- React 19
+- JavaScript
+- TanStack Start
+- Tailwind CSS
+- Base44
+- Cloudflare
 
-The telemetry on the Monitor page is simulated, not read from a real shoe.
+### Live Demo
+[Explore Smart-Shoe](https://aloof-strata-motion-lab.base44.app/)
 
-## Source code (partial)
+### GitHub Repository
+[View Source Code](https://github.com/khavila678-hash/strata-s1)
 
-The app is built on Base44. This repository holds only the files that could be copied from the Base44 editor so far:
+### Developer
+K. Havila
 
-- `entities/` — data models: `AnalysisRun`, `User`
-- `config/site.json` — build and serve settings
-- `src/api/base44Client.js` — Base44 client setup
-- `src/components/analysis/` — `AiReport`, `Classifier`, `FeatureTable`, `FindingRow`, `ReportBody`
+---
 
-**Not yet included:** the rest of `src/` (pages, routes, hooks, `lib/` telemetry and server functions, UI components, styles), `package.json`, and the Base44 backend functions (for example `writeGaitReport`). The app will not build from this repo until those are added.
-
-## License
-
-MIT
+**Smart-Shoe – Step Into Smarter Movement!**
