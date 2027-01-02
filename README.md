@@ -41,3 +41,4 @@ Source code: [punithakandra/smart-shoe](https://github.com/punithakandra/smart-s
 ---
 
 *Smart Shoe: step into smarter movement.*
+
